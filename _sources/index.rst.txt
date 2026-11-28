@@ -26,11 +26,17 @@ Documentation
        <span>Documentation for CONNECT and its cosmological inference tools.</span>
        <span class="resource-link">Open documentation <span aria-hidden="true">&#8594;</span></span>
      </a>
-     <a class="resource-card" href="https://aarhuscosmology.github.io/CLASSpp">
-       <span class="resource-type">Coming soon</span>
+     <a class="resource-card" href="https://aarhuscosmology.github.io/client-f/">
+       <span class="resource-type">Likelihood emulator</span>
+       <strong>CLiENT</strong>
+       <span>Neural-network emulation of cosmological likelihoods. Documents client-f, the version with the newest features.</span>
+       <span class="resource-link">Open documentation <span aria-hidden="true">&#8594;</span></span>
+     </a>
+     <a class="resource-card" href="https://aarhuscosmology.github.io/CLASSpp/">
+       <span class="resource-type">Einstein&#8211;Boltzmann solver</span>
        <strong>CLASS++</strong>
-       <span>Documentation for the forthcoming C++ implementation of CLASS.</span>
-       <span class="resource-link">Visit documentation <span aria-hidden="true">&#8594;</span></span>
+       <span>The C++ evolution of CLASS: tutorials, model showcases and the C++ API reference.</span>
+       <span class="resource-link">Open documentation <span aria-hidden="true">&#8594;</span></span>
      </a>
    </div>
 
