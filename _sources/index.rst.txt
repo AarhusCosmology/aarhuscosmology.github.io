@@ -21,15 +21,15 @@ Documentation
        <span class="resource-link">Open documentation <span aria-hidden="true">&#8594;</span></span>
      </a>
      <a class="resource-card" href="https://aarhuscosmology.github.io/connect_public/">
-       <span class="resource-type">Cosmology code</span>
+       <span class="resource-type">Observable emulator</span>
        <strong>CONNECT</strong>
-       <span>Documentation for CONNECT and its cosmological inference tools.</span>
+       <span>Neural-network emulation of CLASS observables for fast parameter inference.</span>
        <span class="resource-link">Open documentation <span aria-hidden="true">&#8594;</span></span>
      </a>
      <a class="resource-card" href="https://aarhuscosmology.github.io/client-f/">
        <span class="resource-type">Likelihood emulator</span>
        <strong>CLiENT</strong>
-       <span>Neural-network emulation of cosmological likelihoods. Documents client-f, the version with the newest features.</span>
+       <span>Neural-network emulation of cosmological likelihoods. The manual covers client-f, where new features are published first.</span>
        <span class="resource-link">Open documentation <span aria-hidden="true">&#8594;</span></span>
      </a>
      <a class="resource-card" href="https://aarhuscosmology.github.io/CLASSpp/">
