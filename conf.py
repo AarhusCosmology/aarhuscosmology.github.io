@@ -71,7 +71,7 @@ html_context = {
     'display_github': True,
     'github_user': 'AarhusCosmology',
     'github_repo': 'aarhuscosmology.github.io',
-    'github_version': 'main',
+    'github_version': 'gh-pages',
     'conf_py_path': '/',
 }
 # html_favicon           = html_static_path[0] + '/favicon.ico'
